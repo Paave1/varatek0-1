@@ -1063,6 +1063,17 @@ footer {
         margin-right: 15px;
     }
     
+    /* Swap language switcher and burger positions */
+    .header-right {
+        display: flex;
+    }
+    .language-switcher {
+        order: 1;
+    }
+    .mobile-menu-toggle {
+        order: 2;
+    }
+    
     nav#mainNav {
         position: fixed;
         top: 0;
@@ -1237,6 +1248,11 @@ footer {
         right: auto;
         margin: 0;
         align-self: center;
+        order: 1;
+    }
+    
+    .mobile-menu-toggle {
+        order: 2;
     }
     
     .hero h1 {
