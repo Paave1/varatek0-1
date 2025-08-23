@@ -1232,9 +1232,11 @@ footer {
     }
     
     .language-switcher {
-        position: absolute;
-        top: 20px;
-        right: 70px;
+        position: static;
+        top: auto;
+        right: auto;
+        margin: 0;
+        align-self: center;
     }
     
     .hero h1 {
